@@ -1,0 +1,2 @@
+Patterns discussed:
+Facade pattern
